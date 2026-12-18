@@ -69,7 +69,7 @@ These projects demonstrate practical IT Support, Help Desk, Desktop Support, Mic
 | [Server, Network & Virtualization Home Lab](https://github.com/tech-76/server-network-virtualization-home-lab) | Dell rack servers, Cisco switches and routers, server-rack organization, patch panels, structured cabling, custom RJ45 cables, Proxmox virtualization, Linux deployments, NAS administration, RAID configurations, and infrastructure troubleshooting |
 | [Instant Development Environment Lab](https://github.com/tech-76/instant-dev-environment-lab) | GitHub Codespaces, VS Code Dev Containers, Docker fundamentals, Linux command-line practice, GitHub Actions automation, reproducible environments, troubleshooting, and technical documentation |
 | [Wireshark Network Analysis Labs](https://github.com/tech-76/wireshark-network-analysis-labs) | Packet capture, Wireshark display filters, ICMP, DNS, DHCP, ARP, TCP, HTTP, HTTPS/TLS, IPv6, packet-level troubleshooting, technical findings, and ethical capture practices |
-| [IT Support Ticket Documentation Lab](https://github.com/tech-76/it-support-ticket-documentation-lab) | Realistic support tickets, issue investigation, Microsoft 365, Outlook, Active Directory, VPN, DNS, password resets, user communication, escalation notes, and resolution documentation |
+| [IT Support Ticket Documentation Lab](https://github.com/tech-76/IT-Support-Ticket-Documentation) | Realistic support tickets, issue investigation, Microsoft 365, Outlook, Active Directory, VPN, DNS, password resets, user communication, escalation notes, and resolution documentation |
 
 ---
 
